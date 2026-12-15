@@ -49,6 +49,10 @@ export const es: Dictionary = {
         title: "Simplifica primero el sistema",
         body: "Los productos complejos rara vez se simplifican agregando otra función. Empiezo por las reglas de fondo: qué depende de qué, qué decisiones realmente importan y qué se puede eliminar. Muchas veces la mejor forma de simplificar la interfaz es simplificar el sistema detrás de ella.",
       },
+      {
+        title: "Explora más rápido. Decide con criterio.",
+        body: "Creo agentes de IA especializados y habilidades reutilizables con personas de diseño, ingeniería y producto. Partimos de los sistemas de diseño, las reglas del negocio y las restricciones técnicas con las que ya trabajamos. Los uso para ordenar información, explorar más alternativas y poner a prueba ideas antes. Así tengo más tiempo para interpretar lo que aprendemos, cuestionar supuestos y decidir qué compromisos valen la pena.",
+      },
     ],
     featuredWorkTitle: "Proyectos destacados",
     viewAllProjects: "Ver todos los proyectos",
@@ -159,7 +163,7 @@ export const es: Dictionary = {
         },
         {
           title: "Flujos de trabajo asistidos por IA",
-          body: "Uso agentes especializados e instrucciones que construimos en equipo para explorar alternativas. Al revisar este portafolio, la IA me ayudó a detectar cuánto había que desplazarse antes de ver mi trabajo. Elegí subir los casos y sus resultados y mantener la identidad visual.",
+          body: "La IA también se ha vuelto parte habitual de mi trabajo de diseño. Mi equipo usa un entorno de IA adaptado a nuestra forma de trabajar, y desarrollamos agentes especializados y habilidades reutilizables junto con diseño, ingeniería y producto. Partimos de los productos en los que trabajamos, teniendo en cuenta sus sistemas de diseño, reglas de negocio y restricciones técnicas.\n\nUso IA en casi todas las etapas del proceso de diseño, aunque cuánto recurro a ella depende de la tarea. Me resulta especialmente útil para explorar posibilidades, ordenar información y darles a las ideas una forma que permita probarlas antes. Me involucro más a la hora de interpretar hallazgos, cuestionar supuestos y decidir qué compromisos valen la pena. Es ahí donde quiero dedicar la mayor parte de mi tiempo como diseñador.",
         },
       ],
     },

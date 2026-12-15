@@ -49,6 +49,10 @@ export const ptBR: Dictionary = {
         title: "Simplifique o sistema primeiro",
         body: "Produtos complexos raramente ficam mais simples adicionando mais uma funcionalidade. Eu começo pelas regras por baixo: o que depende do quê, quais decisões realmente importam e o que pode ser removido. Muitas vezes o melhor jeito de simplificar a interface é simplificar o sistema por trás dela.",
       },
+      {
+        title: "Explore mais rápido. Decida com critério.",
+        body: "Crio agentes especializados e skills reutilizáveis com pessoas de design, engenharia e produto. A gente parte dos design systems, das regras de negócio e das restrições técnicas com que já trabalha. Uso esses recursos para organizar informações, explorar mais alternativas e testar ideias mais cedo. Assim sobra mais tempo para interpretar o que aprendemos, questionar premissas e decidir quais concessões valem a pena.",
+      },
     ],
     featuredWorkTitle: "Trabalhos em destaque",
     viewAllProjects: "Ver todos os projetos",
@@ -159,7 +163,7 @@ export const ptBR: Dictionary = {
         },
         {
           title: "Fluxos com IA",
-          body: "Uso agentes especializados e instruções que construímos em equipe para explorar alternativas. Na revisão deste portfólio, a IA ajudou a identificar onde o trabalho demorava a aparecer. Escolhi subir os cases e seus resultados, mantendo a identidade visual.",
+          body: "A IA também passou a fazer parte da minha rotina de design. Meu time usa um ambiente de IA que adaptamos ao nosso trabalho, e construímos agentes especializados e skills reutilizáveis junto com design, engenharia e produto. Partimos dos produtos em que de fato trabalhamos, levando em conta seus design systems, regras de negócio e limitações técnicas.\n\nUso IA em praticamente todas as etapas do processo de design, mas o quanto recorro a ela depende da tarefa. Ela ajuda principalmente a explorar possibilidades, organizar informações e colocar ideias em um formato que possa ser testado mais cedo. Faço questão de me envolver mais na hora de interpretar os resultados, questionar premissas e decidir quais concessões valem a pena. É aí que quero dedicar a maior parte do meu tempo como designer.",
         },
       ],
     },

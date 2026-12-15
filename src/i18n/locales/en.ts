@@ -49,6 +49,10 @@ export const en: Dictionary = {
         title: "Simplify the system first",
         body: "Complex products rarely get simpler by adding another feature. I start with the rules underneath: what depends on what, which decisions actually matter, and what can be removed. Often the best way to simplify the interface is to simplify the system behind it.",
       },
+      {
+        title: "Explore faster. Decide deliberately.",
+        body: "I build specialized AI agents and reusable skills with people in design, engineering, and product. We build them around the design systems, business rules, and technical constraints we actually work with. I use them to make sense of information, explore more options, and get ideas ready to test sooner. That gives me more time to interpret what we learn, question assumptions, and decide which trade-offs are worth making.",
+      },
     ],
     featuredWorkTitle: "Featured work",
     viewAllProjects: "View all projects",
@@ -159,7 +163,7 @@ export const en: Dictionary = {
         },
         {
           title: "AI-Assisted Workflows",
-          body: "I use specialized agents and instructions built with my team to explore alternatives. When I reviewed this portfolio, AI helped spot how far visitors had to scroll before seeing my work. I chose to move the cases and results up and keep the visual identity.",
+          body: "AI has also become a regular part of my design practice. My team works with a custom AI harness, and we develop specialized agents and reusable skills together across design, engineering, and product. These are built around the actual products we work on, taking into account their design systems, business rules, and technical constraints.\n\nI use AI at pretty much every stage of the design process, although how much I rely on it varies depending on the task. It's particularly useful for exploring possibilities, processing information, and getting ideas into a testable form faster. I'm more deliberate about my own involvement when it comes to interpreting findings, challenging assumptions, or deciding which trade-offs are worth making. That's where I want to spend most of my time as a designer.",
         },
       ],
     },
