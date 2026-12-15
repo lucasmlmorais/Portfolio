@@ -1,4 +1,5 @@
 import { createBrowserRouter } from "react-router";
+import { PAGE_PATHS } from "../routing";
 import { Layout } from "./components/Layout";
 import { RootRedirect } from "./components/RootRedirect";
 import { Home } from "./pages/Home";
@@ -18,12 +19,12 @@ export const router = createBrowserRouter(
       Component: Layout,
       children: [
         { index: true, Component: Home },
-        { path: "work", Component: Work },
-        { path: "case-study/cms-migration", Component: CaseStudyCMS },
-        { path: "case-study/ordering-optimization", Component: CaseStudyOrdering },
-        { path: "about", Component: About },
-        { path: "resume", Component: Resume },
-        { path: "contact", Component: Contact },
+        { path: PAGE_PATHS.work, Component: Work },
+        { path: PAGE_PATHS.cmsMigration, Component: CaseStudyCMS },
+        { path: PAGE_PATHS.orderingOptimization, Component: CaseStudyOrdering },
+        { path: PAGE_PATHS.about, Component: About },
+        { path: PAGE_PATHS.resume, Component: Resume },
+        { path: PAGE_PATHS.contact, Component: Contact },
         { path: "*", Component: NotFound },
       ],
     },

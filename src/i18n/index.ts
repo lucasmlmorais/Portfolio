@@ -2,8 +2,9 @@ import type { Dictionary } from "./types";
 import { en } from "./locales/en";
 import { ptBR } from "./locales/pt-BR";
 import { es } from "./locales/es";
+import { SUPPORTED_LOCALES } from "../routing";
 
-export const SUPPORTED_LOCALES = ["pt-br", "en", "es"] as const;
+export { SUPPORTED_LOCALES };
 export type Locale = (typeof SUPPORTED_LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = "pt-br";
 
