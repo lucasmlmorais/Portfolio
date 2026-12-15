@@ -46,7 +46,7 @@ function Chrome({ invalidLocale = false }: { invalidLocale?: boolean }) {
   const isActive = (path: string) => {
     const base = `/${locale}`;
     if (path === base) {
-      return location.pathname === base;
+      return location.pathname === base || location.pathname === `${base}/`;
     }
     return location.pathname.startsWith(path);
   };
