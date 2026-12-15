@@ -1,3 +1,4 @@
+import { CaseStudyNextSteps } from "../components/CaseStudyNextSteps";
 import { Link } from "react-router";
 import { ArrowLeft } from "lucide-react";
 import { useState } from "react";
@@ -281,6 +282,7 @@ export function CaseStudyOrdering() {
         </ul>
       </section>
       </Reveal>
+      <CaseStudyNextSteps next="cms" />
     </div>
     </>
   );

@@ -21,8 +21,12 @@ export const ptBR: Dictionary = {
     backToWork: "Voltar para trabalhos",
     downloadResume: "Baixar currículo",
     viewSelectedWork: "Ver trabalhos selecionados",
+    nextCase: "Ver próximo case",
+    getInTouch: "Fale comigo",
+    keepExploring: "Continue explorando",
   },
   home: {
+    heroRole: "Product Designer Sênior · Design Systems e Growth",
     openToWork: "Aberto a novas oportunidades",
     heroTitle: "Eu crio produtos digitais que fazem negócios complexos parecerem simples.",
     heroSubtitle:
@@ -51,12 +55,13 @@ export const ptBR: Dictionary = {
     projects: {
       cms: {
         title: "Migração de CMS para uma Plataforma Multimarca de Restaurantes",
-        blurb:
-          "Migrei o CMS legado de 3 marcas de restaurante. Reduzi os componentes únicos em 60% e deixei o time de marketing atualizar conteúdo sem depender de design.",
+        blurb: "Migrei o CMS legado de três marcas de restaurantes e dei autonomia ao marketing para atualizar conteúdo.",
+        outcomeLabel: "Menos componentes únicos",
       },
       ordering: {
         title: "Otimização da Experiência de Pedido para uma Plataforma de Restaurantes",
-        blurb: "Criei um cardápio de consulta sem exigir localização e agilizei essa escolha para quem decide pedir. A conversão geral foi de 6% para 8%.",
+        blurb: "Separei a consulta do cardápio da escolha da unidade e simplifiquei essa etapa para quem decide pedir.",
+        outcomeLabel: "Conversão geral de pedidos",
       },
     },
     aboutTitle: "Sobre",
@@ -154,7 +159,7 @@ export const ptBR: Dictionary = {
         },
         {
           title: "Fluxos com IA",
-          body: "Uso de ferramentas de IA para acelerar trabalho de produção, incluindo colocar o código deste portfólio no ar com o Claude Code",
+          body: "Uso agentes especializados e instruções que construímos em equipe para explorar alternativas. Na revisão deste portfólio, a IA ajudou a identificar onde o trabalho demorava a aparecer. Escolhi subir os cases e seus resultados, mantendo a identidade visual.",
         },
       ],
     },
@@ -174,9 +179,10 @@ export const ptBR: Dictionary = {
         location: "Belo Horizonte, Brasil",
         period: "Abril 2021 - Presente",
         intro:
-          "Product Designer atuando de ponta a ponta na ideação e desenvolvimento de produtos digitais com squads ágeis.",
+          "Desde 2022, lidero o relacionamento com o cliente e a operação de design da conta, coordenando especialistas de UX Research, Visual Design e UX Writing.",
         items: [
-          "Desde 2022, lidero o relacionamento com o cliente e a operação de design da conta, coordenando especialistas de UX Research, Visual Design e UX Writing",
+          "Liderei o design da migração de CMS de três marcas de restaurantes, com 60% menos componentes únicos para manter.",
+          "Desenhei melhorias na jornada de pedidos de uma plataforma cuja conversão geral passou de 6% para 8%.",
           "Referência de UX design entre produtos de analytics de dados, plataformas de gestão interna, apps de comunidade mobile, plataformas de restaurante/QSR, e-commerce e produtos internacionais",
           "Facilito workshops de discovery e apoio discovery contínuo em projetos mais longos",
           "Mentoro novos designers no processo de design e na facilitação de workshops",

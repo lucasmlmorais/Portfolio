@@ -21,8 +21,12 @@ export const es: Dictionary = {
     backToWork: "Volver a proyectos",
     downloadResume: "Descargar currículum",
     viewSelectedWork: "Ver proyectos destacados",
+    nextCase: "Ver el siguiente caso",
+    getInTouch: "Ponte en contacto",
+    keepExploring: "Sigue explorando",
   },
   home: {
+    heroRole: "Diseñador de Producto Senior · Sistemas de diseño y crecimiento",
     openToWork: "Abierto a nuevas oportunidades",
     heroTitle: "Diseño productos digitales que hacen que negocios complejos se sientan simples.",
     heroSubtitle:
@@ -51,13 +55,13 @@ export const es: Dictionary = {
     projects: {
       cms: {
         title: "Migración de CMS para una plataforma multimarca de restaurantes",
-        blurb:
-          "Migré un CMS heredado para 3 marcas de restaurantes. Reduje los componentes únicos en 60% y dejé que marketing actualizara contenido sin pasar por diseño.",
+        blurb: "Migré el CMS heredado de tres marcas de restaurantes para que marketing pudiera actualizar el contenido con autonomía.",
+        outcomeLabel: "Menos componentes únicos",
       },
       ordering: {
         title: "Optimización del flujo de pedidos para una plataforma de restaurantes",
-        blurb:
-          "Creé un menú de consulta sin exigir ubicación y agilicé esa elección para quien decide pedir. La conversión general pasó de 6% a 8%.",
+        blurb: "Separé la consulta del menú de la selección del local y simplifiqué ese paso para quienes ya quieren pedir.",
+        outcomeLabel: "Conversión general de pedidos",
       },
     },
     aboutTitle: "Sobre mí",
@@ -155,7 +159,7 @@ export const es: Dictionary = {
         },
         {
           title: "Flujos de trabajo asistidos por IA",
-          body: "Uso herramientas de IA para avanzar más rápido en trabajo de producción, incluyendo el código de este mismo portafolio, hecho con Claude Code",
+          body: "Uso agentes especializados e instrucciones que construimos en equipo para explorar alternativas. Al revisar este portafolio, la IA me ayudó a detectar cuánto había que desplazarse antes de ver mi trabajo. Elegí subir los casos y sus resultados y mantener la identidad visual.",
         },
       ],
     },
@@ -175,9 +179,10 @@ export const es: Dictionary = {
         location: "Belo Horizonte, Brasil",
         period: "Abril 2021 - Presente",
         intro:
-          "Product Designer trabajando de punta a punta en la ideación y el desarrollo de productos digitales junto a equipos ágiles.",
+          "Desde 2022, lidero la relación con el cliente y la operación de diseño de la cuenta, coordinando a especialistas en investigación UX, diseño visual y UX writing.",
         items: [
-          "Desde 2022, lidero las relaciones con clientes y la operación de diseño de la cuenta, coordinando con especialistas de UX Research, Visual Design y UX Writing",
+          "Lideré el diseño de la migración del CMS de tres marcas de restaurantes, con un 60% menos de componentes únicos que mantener.",
+          "Diseñé mejoras en el flujo de pedidos de una plataforma cuya conversión general pasó del 6% al 8%.",
           "Referente de UX en analítica de datos, plataformas de gestión interna, apps de comunidad móvil, plataformas de restaurantes/QSR, e-commerce y productos internacionales",
           "Facilito talleres de discovery y doy soporte a discovery continuo en proyectos de mayor duración",
           "Mentoreo a nuevos diseñadores en el proceso de diseño y en la facilitación de talleres",
