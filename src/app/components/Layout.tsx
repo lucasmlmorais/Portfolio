@@ -1,6 +1,6 @@
-import { Outlet, Link, useLocation, useParams } from "react-router";
+import { Outlet, Link, useLocation, useNavigationType, useParams } from "react-router";
 import { Menu, X, Command } from "lucide-react";
-import { Suspense, lazy, useEffect, useState } from "react";
+import { Suspense, lazy, useEffect, useLayoutEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { DEFAULT_LOCALE, isLocale } from "../../i18n";
 import { LocaleProvider, useLocale, useTranslations } from "../../i18n/context";
@@ -30,10 +30,22 @@ export function Layout() {
   );
 }
 
+// Mounted with the incoming page, after the outgoing page's exit animation.
+function FocusPageStart({ shouldFocus }: { shouldFocus: boolean }) {
+  useLayoutEffect(() => {
+    if (!shouldFocus) return;
+    window.scrollTo({ top: 0, behavior: "instant" });
+    document.getElementById("portfolio-main")?.focus({ preventScroll: true });
+  }, [shouldFocus]);
+
+  return null;
+}
+
 function Chrome({ invalidLocale = false }: { invalidLocale?: boolean }) {
   const locale = useLocale();
   const t = useTranslations();
   const location = useLocation();
+  const navigationType = useNavigationType();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   useEffect(() => {
@@ -189,7 +201,7 @@ function Chrome({ invalidLocale = false }: { invalidLocale?: boolean }) {
           )}
         </div>
       </nav>
-      <main>
+      <main id="portfolio-main" tabIndex={-1} className="focus:outline-none">
         {invalidLocale ? (
           <NotFound />
         ) : (
@@ -201,6 +213,9 @@ function Chrome({ invalidLocale = false }: { invalidLocale?: boolean }) {
               exit={{ opacity: 0, y: -8 }}
               transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
             >
+              <FocusPageStart
+                shouldFocus={navigationType === "PUSH" && location.state?.focusPageStart === true}
+              />
               <Outlet />
             </motion.div>
           </AnimatePresence>

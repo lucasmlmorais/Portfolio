@@ -73,9 +73,13 @@ export interface Dictionary {
     backToWork: string;
     downloadResume: string;
     viewSelectedWork: string;
+    nextCase: string;
+    getInTouch: string;
+    keepExploring: string;
   };
   home: {
     openToWork: string;
+    heroRole: string;
     heroTitle: string;
     heroSubtitle: string;
     howIWorkTitle: string;
@@ -83,8 +87,8 @@ export interface Dictionary {
     featuredWorkTitle: string;
     viewAllProjects: string;
     projects: {
-      cms: { title: string; blurb: string };
-      ordering: { title: string; blurb: string };
+      cms: { title: string; blurb: string; outcomeLabel: string };
+      ordering: { title: string; blurb: string; outcomeLabel: string };
     };
     aboutTitle: string;
     bioParagraphs: string[];

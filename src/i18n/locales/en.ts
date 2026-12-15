@@ -21,8 +21,12 @@ export const en: Dictionary = {
     backToWork: "Back to work",
     downloadResume: "Download resume",
     viewSelectedWork: "View selected work",
+    nextCase: "View next case study",
+    getInTouch: "Get in touch",
+    keepExploring: "Keep exploring",
   },
   home: {
+    heroRole: "Senior Product Designer · Design Systems and Growth",
     openToWork: "Open to new opportunities",
     heroTitle: "I design digital products that make complex businesses feel simple.",
     heroSubtitle:
@@ -45,19 +49,23 @@ export const en: Dictionary = {
         title: "Simplify the system first",
         body: "Complex products rarely get simpler by adding another feature. I start with the rules underneath: what depends on what, which decisions actually matter, and what can be removed. Often the best way to simplify the interface is to simplify the system behind it.",
       },
+      {
+        title: "Explore faster. Decide deliberately.",
+        body: "I build specialized AI agents and reusable skills with people in design, engineering, and product. We build them around the design systems, business rules, and technical constraints we actually work with. I use them to make sense of information, explore more options, and get ideas ready to test sooner. That gives me more time to interpret what we learn, question assumptions, and decide which trade-offs are worth making.",
+      },
     ],
     featuredWorkTitle: "Featured work",
     viewAllProjects: "View all projects",
     projects: {
       cms: {
         title: "CMS Migration for a Multi-Brand Restaurant Platform",
-        blurb:
-          "Migrated a legacy CMS for 3 restaurant brands. Cut unique components by 60% and let marketing teams update content without design in the loop.",
+        blurb: "Migrated a legacy CMS for three restaurant brands so marketing teams could update content on their own.",
+        outcomeLabel: "Fewer unique components",
       },
       ordering: {
         title: "Ordering Experience Optimization for a Restaurant Platform",
-        blurb:
-          "Built a browsing menu that skips the location requirement and sped up that step for people who decide to order. Overall conversion went from 6% to 8%.",
+        blurb: "Separated menu browsing from location selection and simplified that step for people ready to order.",
+        outcomeLabel: "Overall order conversion",
       },
     },
     aboutTitle: "About",
@@ -155,7 +163,7 @@ export const en: Dictionary = {
         },
         {
           title: "AI-Assisted Workflows",
-          body: "Using AI tools to move faster on production work, including shipping this portfolio's code with Claude Code",
+          body: "AI has also become a regular part of my design practice. My team works with a custom AI harness, and we develop specialized agents and reusable skills together across design, engineering, and product. These are built around the actual products we work on, taking into account their design systems, business rules, and technical constraints.\n\nI use AI at pretty much every stage of the design process, although how much I rely on it varies depending on the task. It's particularly useful for exploring possibilities, processing information, and getting ideas into a testable form faster. I'm more deliberate about my own involvement when it comes to interpreting findings, challenging assumptions, or deciding which trade-offs are worth making. That's where I want to spend most of my time as a designer.",
         },
       ],
     },
@@ -175,9 +183,10 @@ export const en: Dictionary = {
         location: "Belo Horizonte, Brazil",
         period: "April 2021 - Present",
         intro:
-          "Product Designer working end-to-end on the ideation and development of digital products with agile squads.",
+          "Since 2022, I’ve led the client relationship and design operations for the account, coordinating UX research, visual design, and UX writing specialists.",
         items: [
-          "Since 2022, lead client relationships and design operations for the account, coordinating with UX Research, Visual Design, and UX Writing specialists",
+          "Led design for a CMS migration across three restaurant brands, leaving 60% fewer unique components to maintain.",
+          "Designed improvements to the ordering journey on a platform where overall conversion rose from 6% to 8%.",
           "UX design reference across data analytics, internal management platforms, mobile community apps, restaurant/QSR platforms, e-commerce, and international products",
           "Facilitate discovery workshops and support continuous discovery on longer engagements",
           "Mentor new designers on the design process and workshop facilitation",
