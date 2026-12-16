@@ -1,3 +1,4 @@
+import { getResumeDownload } from "../lib/resume-download";
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router";
 import {
@@ -109,8 +110,7 @@ export function CommandPalette() {
           <CommandItem
             onSelect={() => {
               const link = document.createElement("a");
-              link.href = `${import.meta.env.BASE_URL}Lucas_Morais_Resume.pdf`;
-              link.download = "Lucas_Morais_Resume.pdf";
+              Object.assign(link, getResumeDownload(locale));
               link.click();
               setOpen(false);
             }}
