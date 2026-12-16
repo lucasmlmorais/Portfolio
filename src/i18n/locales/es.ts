@@ -51,7 +51,7 @@ export const es: Dictionary = {
       },
       {
         title: "Explora más rápido. Decide con criterio.",
-        body: "Creo agentes de IA especializados y habilidades reutilizables con personas de diseño, ingeniería y producto. Partimos de los sistemas de diseño, las reglas del negocio y las restricciones técnicas con las que ya trabajamos. Los uso para ordenar información, explorar más alternativas y poner a prueba ideas antes. Así tengo más tiempo para interpretar lo que aprendemos, cuestionar supuestos y decidir qué compromisos valen la pena.",
+        body: "Mi equipo y yo creamos agentes de IA especializados y habilidades reutilizables para explorar más opciones y probar ideas antes. Así tengo más tiempo para interpretar lo que aprendemos, cuestionar supuestos y decidir qué concesiones valen la pena.",
       },
     ],
     featuredWorkTitle: "Proyectos destacados",

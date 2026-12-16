@@ -51,7 +51,7 @@ export const en: Dictionary = {
       },
       {
         title: "Explore faster. Decide deliberately.",
-        body: "I build specialized AI agents and reusable skills with people in design, engineering, and product. We build them around the design systems, business rules, and technical constraints we actually work with. I use them to make sense of information, explore more options, and get ideas ready to test sooner. That gives me more time to interpret what we learn, question assumptions, and decide which trade-offs are worth making.",
+        body: "My team and I build specialized AI agents and reusable skills to explore more options and test ideas sooner. That gives me more time to interpret what we learn, question assumptions, and decide which trade-offs are worth making.",
       },
     ],
     featuredWorkTitle: "Featured work",
