@@ -1,16 +1,17 @@
+import { getResumeDownload } from "../lib/resume-download";
 import { Download } from "lucide-react";
-import { useTranslations } from "../../i18n/context";
+import { useLocale, useTranslations } from "../../i18n/context";
 
 export function Resume() {
   const t = useTranslations();
+  const locale = useLocale();
 
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-12 sm:py-16 md:py-24">
       <div className="flex flex-col sm:flex-row items-start justify-between gap-4 sm:gap-0 mb-12 sm:mb-16">
         <h1 className="text-3xl sm:text-4xl lg:text-5xl tracking-tight">{t.nav.resume}</h1>
         <a
-          href={`${import.meta.env.BASE_URL}Lucas_Morais_Resume.pdf`}
-          download="Lucas_Morais_Resume.pdf"
+          {...getResumeDownload(locale)}
           className="inline-flex items-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 bg-[#2a2a2a] text-[#fafaf8] rounded-sm hover:bg-[#444] transition-colors text-sm sm:text-base whitespace-nowrap"
         >
           <Download size={16} />

@@ -51,7 +51,7 @@ export const ptBR: Dictionary = {
       },
       {
         title: "Explore mais rápido. Decida com critério.",
-        body: "Crio agentes especializados e skills reutilizáveis com pessoas de design, engenharia e produto. A gente parte dos design systems, das regras de negócio e das restrições técnicas com que já trabalha. Uso esses recursos para organizar informações, explorar mais alternativas e testar ideias mais cedo. Assim sobra mais tempo para interpretar o que aprendemos, questionar premissas e decidir quais concessões valem a pena.",
+        body: "Meu time e eu criamos agentes de IA especializados e skills reutilizáveis para explorar mais opções e testar ideias mais cedo. Isso me dá mais tempo para interpretar o que aprendemos, questionar premissas e decidir quais concessões valem a pena.",
       },
     ],
     featuredWorkTitle: "Trabalhos em destaque",
