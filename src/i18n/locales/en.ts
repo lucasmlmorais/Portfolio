@@ -102,6 +102,7 @@ export const en: Dictionary = {
       "That technical background still shapes the way I work. I tend to gravitate toward the parts of product design that sit beneath the interface: systems, dependencies, edge cases, component architecture, and the occasional webpage everyone quietly hopes someone else will deal with.",
       "For the past five years, I've worked deeply within a multi-brand restaurant platform, helping bring together products and systems that had previously evolved separately across different brands. That has meant everything from consolidating shared experiences and design systems to revisiting key journeys when research or product data showed they weren't working as well as we thought.",
       "Before that, I spent two years designing conversational experiences at one of Brazil's largest chatbot consultancies, working across industries including technology, retail, and pulp and paper.",
+      "AI has also become a regular part of my design practice. My team works with a custom AI harness, and we develop specialized agents and reusable skills together across design, engineering, and product. These are built around the actual products we work on, taking into account their design systems, business rules, and technical constraints. I use AI at pretty much every stage of the design process, although how much I rely on it varies depending on the task. It's particularly useful for exploring possibilities, processing information, and getting ideas into a testable form faster. I'm more deliberate about my own involvement when it comes to interpreting findings, challenging assumptions, or deciding which trade-offs are worth making. That's where I want to spend most of my time as a designer.",
       "Across those roles, I've found that I do my best work when the problem isn't neatly contained in a screen. I enjoy understanding how the pieces connect, finding where complexity is getting in the way, and turning it into something clearer for both users and the teams building the product.",
     ],
     education: {
@@ -163,7 +164,7 @@ export const en: Dictionary = {
         },
         {
           title: "AI-Assisted Workflows",
-          body: "AI has also become a regular part of my design practice. My team works with a custom AI harness, and we develop specialized agents and reusable skills together across design, engineering, and product. These are built around the actual products we work on, taking into account their design systems, business rules, and technical constraints.\n\nI use AI at pretty much every stage of the design process, although how much I rely on it varies depending on the task. It's particularly useful for exploring possibilities, processing information, and getting ideas into a testable form faster. I'm more deliberate about my own involvement when it comes to interpreting findings, challenging assumptions, or deciding which trade-offs are worth making. That's where I want to spend most of my time as a designer.",
+          body: "Custom AI harness, specialized agent development, reusable skills",
         },
       ],
     },

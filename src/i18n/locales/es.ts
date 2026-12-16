@@ -102,6 +102,7 @@ export const es: Dictionary = {
       "Esa formación técnica todavía moldea la forma en que trabajo. Suelo gravitar hacia las partes del diseño de producto que están por debajo de la interfaz: sistemas, dependencias, casos límite, arquitectura de componentes y esa página ocasional que todos esperan en silencio que resuelva otra persona.",
       "En los últimos cinco años, trabajé a fondo dentro de una plataforma de restaurantes multimarca, ayudando a unir productos y sistemas que antes evolucionaban por separado entre marcas. Eso significó desde consolidar experiencias y sistemas de diseño compartidos hasta revisar journeys clave cuando la investigación o los datos de producto mostraban que no funcionaban tan bien como pensábamos.",
       "Antes de eso, pasé dos años diseñando experiencias conversacionales en una de las consultoras de chatbots más grandes de Brasil, trabajando en industrias como tecnología, retail y celulosa y papel.",
+      "La IA también se ha vuelto parte habitual de mi trabajo de diseño. Mi equipo usa un entorno de IA adaptado a nuestra forma de trabajar, y desarrollamos agentes especializados y habilidades reutilizables junto con diseño, ingeniería y producto. Partimos de los productos en los que trabajamos, teniendo en cuenta sus sistemas de diseño, reglas de negocio y restricciones técnicas. Uso IA en casi todas las etapas del proceso de diseño, aunque cuánto recurro a ella depende de la tarea. Me resulta especialmente útil para explorar posibilidades, ordenar información y darles a las ideas una forma que permita probarlas antes. Me involucro más a la hora de interpretar hallazgos, cuestionar supuestos y decidir qué compromisos valen la pena. Es ahí donde quiero dedicar la mayor parte de mi tiempo como diseñador.",
       "A lo largo de esos roles, descubrí que hago mi mejor trabajo cuando el problema no está prolijamente contenido en una pantalla. Disfruto entender cómo se conectan las piezas, encontrar dónde la complejidad se interpone y convertirla en algo más claro tanto para los usuarios como para los equipos que construyen el producto.",
     ],
     education: {
@@ -163,7 +164,7 @@ export const es: Dictionary = {
         },
         {
           title: "Flujos de trabajo asistidos por IA",
-          body: "La IA también se ha vuelto parte habitual de mi trabajo de diseño. Mi equipo usa un entorno de IA adaptado a nuestra forma de trabajar, y desarrollamos agentes especializados y habilidades reutilizables junto con diseño, ingeniería y producto. Partimos de los productos en los que trabajamos, teniendo en cuenta sus sistemas de diseño, reglas de negocio y restricciones técnicas.\n\nUso IA en casi todas las etapas del proceso de diseño, aunque cuánto recurro a ella depende de la tarea. Me resulta especialmente útil para explorar posibilidades, ordenar información y darles a las ideas una forma que permita probarlas antes. Me involucro más a la hora de interpretar hallazgos, cuestionar supuestos y decidir qué compromisos valen la pena. Es ahí donde quiero dedicar la mayor parte de mi tiempo como diseñador.",
+          body: "Entorno de IA personalizado, desarrollo de agentes especializados, habilidades reutilizables",
         },
       ],
     },

@@ -102,6 +102,7 @@ export const ptBR: Dictionary = {
       "Essa bagagem técnica ainda molda a forma como eu trabalho. Costumo gravitar para as partes do design de produto que ficam por baixo da interface: sistemas, dependências, casos extremos, arquitetura de componentes e aquela página ocasional que todo mundo secretamente espera que outra pessoa resolva.",
       "Nos últimos cinco anos, trabalhei a fundo dentro de uma plataforma de restaurantes multimarca, ajudando a aproximar produtos e sistemas que antes evoluíam separadamente entre as marcas. Isso envolveu desde consolidar experiências e sistemas de design compartilhados até revisitar jornadas-chave quando pesquisa ou dados de produto mostravam que elas não funcionavam tão bem quanto a gente pensava.",
       "Antes disso, passei dois anos desenhando experiências conversacionais em uma das maiores consultorias de chatbot do Brasil, atuando em setores como tecnologia, varejo e papel e celulose.",
+      "A IA também passou a fazer parte da minha rotina de design. Meu time usa um ambiente de IA que adaptamos ao nosso trabalho, e construímos agentes especializados e skills reutilizáveis junto com design, engenharia e produto. Partimos dos produtos em que de fato trabalhamos, levando em conta seus design systems, regras de negócio e limitações técnicas. Uso IA em praticamente todas as etapas do processo de design, mas o quanto recorro a ela depende da tarefa. Ela ajuda principalmente a explorar possibilidades, organizar informações e colocar ideias em um formato que possa ser testado mais cedo. Faço questão de me envolver mais na hora de interpretar os resultados, questionar premissas e decidir quais concessões valem a pena. É aí que quero dedicar a maior parte do meu tempo como designer.",
       "Ao longo dessas experiências, percebi que faço meu melhor trabalho quando o problema não está bem contido numa tela. Gosto de entender como as peças se conectam, encontrar onde a complexidade está atrapalhando e transformar isso em algo mais claro tanto para os usuários quanto para os times que constroem o produto.",
     ],
     education: {
@@ -163,7 +164,7 @@ export const ptBR: Dictionary = {
         },
         {
           title: "Fluxos com IA",
-          body: "A IA também passou a fazer parte da minha rotina de design. Meu time usa um ambiente de IA que adaptamos ao nosso trabalho, e construímos agentes especializados e skills reutilizáveis junto com design, engenharia e produto. Partimos dos produtos em que de fato trabalhamos, levando em conta seus design systems, regras de negócio e limitações técnicas.\n\nUso IA em praticamente todas as etapas do processo de design, mas o quanto recorro a ela depende da tarefa. Ela ajuda principalmente a explorar possibilidades, organizar informações e colocar ideias em um formato que possa ser testado mais cedo. Faço questão de me envolver mais na hora de interpretar os resultados, questionar premissas e decidir quais concessões valem a pena. É aí que quero dedicar a maior parte do meu tempo como designer.",
+          body: "Harness de IA personalizado, desenvolvimento de agentes especializados, skills reutilizáveis",
         },
       ],
     },
