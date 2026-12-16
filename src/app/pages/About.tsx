@@ -96,11 +96,7 @@ export function About() {
             <Reveal key={domain.title} delay={index * 0.05}>
               <div className="bg-[#f0f0ec] p-6 rounded-sm h-full">
                 <h3 className="text-lg mb-2 tracking-tight">{domain.title}</h3>
-                <div className="space-y-3 text-[#666] text-sm leading-relaxed">
-                  {domain.body.split("\n\n").map((paragraph) => (
-                    <p key={paragraph}>{paragraph}</p>
-                  ))}
-                </div>
+                <p className="text-[#666] text-sm leading-relaxed">{domain.body}</p>
               </div>
             </Reveal>
           ))}
