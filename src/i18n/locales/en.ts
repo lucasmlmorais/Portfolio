@@ -318,7 +318,8 @@ export const en: Dictionary = {
       title: "One CMS for three restaurant brands",
       summary: "A shared set of components, with room for each brand to look like itself.",
       comparison: "One component, three brand variants",
-      placeholder: "Layout preview with placeholder screens",
+      zoomHint: "Tap a card to enlarge",
+      closePreview: "Close preview",
     },
     overview: {
       heading: "Overview",

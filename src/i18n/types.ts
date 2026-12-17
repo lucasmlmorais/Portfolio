@@ -187,7 +187,7 @@ export interface Dictionary {
     downloadAction: string;
   };
   caseStudyCMS: CaseStudyDictionary & {
-    mobileHero: { title: string; summary: string; comparison: string; placeholder: string };
+    mobileHero: { title: string; summary: string; comparison: string; zoomHint: string; closePreview: string };
   };
   caseStudyOrdering: CaseStudyDictionary;
 }

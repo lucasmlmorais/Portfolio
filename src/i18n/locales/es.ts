@@ -318,7 +318,8 @@ export const es: Dictionary = {
       title: "Un CMS para tres marcas de restaurantes",
       summary: "Una base de componentes compartida, sin perder la identidad de cada marca.",
       comparison: "Un componente, tres variantes de marca",
-      placeholder: "Previa del diseño con pantallas provisionales",
+      zoomHint: "Toca una tarjeta para ampliarla",
+      closePreview: "Cerrar vista ampliada",
     },
     overview: {
       heading: "Panorama general",

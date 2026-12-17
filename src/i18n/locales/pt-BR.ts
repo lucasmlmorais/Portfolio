@@ -318,7 +318,8 @@ export const ptBR: Dictionary = {
       title: "Um CMS para três marcas de restaurante",
       summary: "Uma base de componentes compartilhada, sem abrir mão da identidade de cada marca.",
       comparison: "Um componente, três versões de marca",
-      placeholder: "Prévia de layout com telas provisórias",
+      zoomHint: "Toque num card para ampliar",
+      closePreview: "Fechar visualização ampliada",
     },
     overview: {
       heading: "Visão geral",
