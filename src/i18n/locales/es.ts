@@ -314,6 +314,12 @@ export const es: Dictionary = {
     title: "Migración de CMS para una plataforma multimarca de restaurantes",
     subtitle:
       "Un CMS heredado le estaba poniendo un techo a 3 marcas de restaurantes. Usé la migración para repensar el diseño multimarca desde cero, en lugar de solo trasladar los componentes viejos a tecnología nueva.",
+    mobileHero: {
+      title: "Un CMS para tres marcas de restaurantes",
+      summary: "Una base de componentes compartida, sin perder la identidad de cada marca.",
+      comparison: "Un componente, tres variantes de marca",
+      placeholder: "Previa del diseño con pantallas provisionales",
+    },
     overview: {
       heading: "Panorama general",
       yearLabel: "Año",

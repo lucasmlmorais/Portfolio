@@ -314,6 +314,12 @@ export const en: Dictionary = {
     title: "CMS Migration for a Multi-Brand Restaurant Platform",
     subtitle:
       "A legacy CMS was holding back 3 restaurant brands. I used the migration to rethink multi-brand design from the ground up, instead of just porting old components to new tech.",
+    mobileHero: {
+      title: "One CMS for three restaurant brands",
+      summary: "A shared set of components, with room for each brand to look like itself.",
+      comparison: "One component, three brand variants",
+      placeholder: "Layout preview with placeholder screens",
+    },
     overview: {
       heading: "Overview",
       yearLabel: "Year",

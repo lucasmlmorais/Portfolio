@@ -7,7 +7,7 @@ import { Reveal } from "../components/Reveal";
 import { ReadingProgress } from "../components/ReadingProgress";
 import { useLocale, useTranslations } from "../../i18n/context";
 import cmsHero from "../../imports/case-studies/cms-intro.png";
-import cmsHeroMobile from "../../imports/case-studies/cms-intro-mobile.png";
+import { CmsMobileHero } from "../components/CmsMobileHero";
 import cmsShowcase1 from "../../imports/case-studies/cms-showcase-1.png";
 import cmsShowcase2 from "../../imports/case-studies/cms-showcase-2.png";
 import cmsProblemDesktopEn from "../../imports/case-studies/cms-problem-en.png";
@@ -71,19 +71,22 @@ export function CaseStudyCMS() {
         {common.backToWork}
       </Link>
 
-      <h1 className="text-3xl sm:text-4xl lg:text-5xl mb-4 sm:mb-6 tracking-tight leading-tight">
-        {t.title}
-      </h1>
-      <p className="text-base sm:text-lg md:text-xl text-[#666] mb-8 sm:mb-12 leading-relaxed">
-        {t.subtitle}
-      </p>
+      <CmsMobileHero {...t.mobileHero} />
 
-      <div
-        className="rounded-sm mb-12 sm:mb-16 overflow-hidden cursor-pointer hover:opacity-95 transition-opacity"
-        onClick={() => setModalImage({ src: cmsHero, alt: t.title })}
-      >
-        <img src={cmsHeroMobile} alt={t.title} className="w-full h-auto md:hidden" />
-        <img src={cmsHero} alt={t.title} className="hidden w-full h-auto md:block" />
+      <div className="hidden md:block">
+        <h1 className="text-4xl lg:text-5xl mb-6 tracking-tight leading-tight">
+          {t.title}
+        </h1>
+        <p className="text-xl text-[#666] mb-12 leading-relaxed">
+          {t.subtitle}
+        </p>
+
+        <div
+          className="rounded-sm mb-16 overflow-hidden cursor-pointer hover:opacity-95 transition-opacity"
+          onClick={() => setModalImage({ src: cmsHero, alt: t.title })}
+        >
+          <img src={cmsHero} alt={t.title} loading="lazy" className="w-full h-auto" />
+        </div>
       </div>
 
       {/* Overview */}
