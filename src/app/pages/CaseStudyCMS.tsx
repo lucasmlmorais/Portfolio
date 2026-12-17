@@ -85,7 +85,16 @@ export function CaseStudyCMS() {
           className="rounded-sm mb-16 overflow-hidden cursor-pointer hover:opacity-95 transition-opacity"
           onClick={() => setModalImage({ src: cmsHero, alt: t.title })}
         >
-          <img src={cmsHero} alt={t.title} loading="lazy" className="w-full h-auto" />
+          <picture>
+            <source media="(min-width: 48rem)" srcSet={cmsHero} />
+            <img
+              src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+              alt={t.title}
+              width={1630}
+              height={965}
+              className="w-full h-auto"
+            />
+          </picture>
         </div>
       </div>
 
