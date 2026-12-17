@@ -1,8 +1,10 @@
-import { useRef, useState } from "react";
+import { useLayoutEffect, useRef, useState } from "react";
 import { Maximize2, X } from "lucide-react";
 import outback from "../../imports/case-studies/cms-brand-cards/outback.jpg";
 import carrabbas from "../../imports/case-studies/cms-brand-cards/carrabbas.jpg";
 import bonefish from "../../imports/case-studies/cms-brand-cards/bonefish.jpg";
+
+const transparentImage = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
 
 const variants = [
   { brand: "Outback", src: outback, width: 580, height: 893 },
@@ -22,7 +24,19 @@ export function CmsMobileHero({
   title, summary, comparison, zoomHint, closePreview,
 }: CmsMobileHeroProps) {
   const dialog = useRef<HTMLDialogElement>(null);
+  const closeButton = useRef<HTMLButtonElement>(null);
   const [selected, setSelected] = useState<(typeof variants)[number] | null>(null);
+
+  useLayoutEffect(() => {
+    if (!selected || !dialog.current || dialog.current.open) return;
+    dialog.current.showModal();
+    closeButton.current?.focus();
+  }, [selected]);
+
+  function closeCard() {
+    dialog.current?.close();
+    setSelected(null);
+  }
 
   return (
     <header className="mb-10 md:hidden">
@@ -43,22 +57,22 @@ export function CmsMobileHero({
               <button
                 type="button"
                 aria-haspopup="dialog"
-                onClick={() => {
-                  setSelected(variant);
-                  dialog.current?.showModal();
-                }}
+                onClick={() => setSelected(variant)}
                 className="block w-full rounded-sm text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2a2a2a]"
               >
                 <span className="mb-1.5 block text-[11px] font-medium sm:text-xs">
                   {variant.brand}
                 </span>
-                <img
-                  src={variant.src}
-                  width={variant.width}
-                  height={variant.height}
-                  alt=""
-                  className="h-auto w-full rounded-sm border border-black/10"
-                />
+                <picture>
+                  <source media="(width < 48rem)" srcSet={variant.src} />
+                  <img
+                    src={transparentImage}
+                    width={variant.width}
+                    height={variant.height}
+                    alt=""
+                    className="h-auto w-full rounded-sm border border-black/10"
+                  />
+                </picture>
               </button>
             </li>
           ))}
@@ -68,14 +82,17 @@ export function CmsMobileHero({
       <dialog
         ref={dialog}
         aria-label={selected?.brand ?? comparison}
-        onClose={() => setSelected(null)}
+        onCancel={(event) => {
+          event.preventDefault();
+          closeCard();
+        }}
         className="m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-[24rem] overflow-y-auto rounded-sm bg-[#f7f7f5] p-0 text-[#2a2a2a] backdrop:bg-black/75"
       >
         {selected && (
           <>
             <div className="sticky top-0 flex items-center justify-between border-b border-[#e5e5e0] bg-[#f7f7f5] px-3 py-1">
               <p className="text-sm font-medium">{selected.brand}</p>
-              <button type="button" aria-label={closePreview} onClick={() => dialog.current?.close()} className="grid size-11 place-items-center rounded-sm focus-visible:outline-2">
+              <button ref={closeButton} type="button" aria-label={closePreview} onClick={closeCard} className="grid size-11 place-items-center rounded-sm focus-visible:outline-2">
                 <X size={20} aria-hidden="true" />
               </button>
             </div>
