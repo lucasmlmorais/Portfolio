@@ -1,0 +1,97 @@
+.cms-rewards-caption { padding:1rem .1rem 0; color:#666; font-size:.875rem; line-height:1.55; }
+.cms-rewards-caption strong { color:#2a2a2a; }
+.cms-rewards-caption p { margin-top:.25rem; }
+.cms-rewards-caption span { display:flex; align-items:center; gap:.45rem; font-size:.75rem; margin-top:.5rem; }
+.cms-review-dialog { margin:auto; width:calc(100% - 1.25rem); max-width:58rem; max-height:90dvh; overflow:auto; padding:0; border:0; border-radius:.4rem; background:#f7f7f5; }
+.cms-review-dialog::backdrop { background:#0c0807c7; }
+.cms-review-dialog-bar { position:sticky; top:0; background:#f7f7f5; color:#2a2a2a; display:flex; justify-content:space-between; align-items:center; padding:0 .8rem; }
+.cms-review-dialog-bar button { display:grid; min-height:44px; min-width:44px; place-items:center; cursor:pointer; }
+.cms-review-dialog img { display:block; width:100%; max-height:calc(90dvh - 44px); height:auto; object-fit:contain; }
+.cms-rewards-vertical .cms-cover__art { aspect-ratio:1.01; }
+.cms-rewards-vertical .cms-cover__tile { text-align:left; padding:0; cursor:zoom-in; }
+.cms-rewards-vertical .cms-cover__tile--1 { width:47%; left:26.5%; top:5%; }
+.cms-rewards-vertical .cms-cover__tile--0,.cms-rewards-vertical .cms-cover__tile--2 { top:14%; width:43%; }
+.cms-rewards-vertical .cms-cover__art::after { height:8%; }
+.cms-rewards-vertical .cms-cover__tile:focus-visible { outline:2px solid #fbd7af; outline-offset:2px; }
+.cms-updated-proof { margin-bottom:3.25rem; }
+.cms-fields-kicker {
+  color:#764d42; font-size:.68rem; font-weight:650; letter-spacing:.12em; text-transform:uppercase; margin:0 0 .45rem;
+}
+.cms-fields h2 { font-size:clamp(1.2rem,3vw,1.65rem); font-weight:500; line-height:1.25; letter-spacing:-.025em; margin-bottom:.5rem; }
+.cms-fields-intro { max-width:38rem; color:#64615d; font-size:.875rem; line-height:1.55; margin-bottom:1.15rem; }
+.cms-fields-grid { display:grid; gap:1.15rem; align-items:start; }
+.cms-fields-grid figure { min-width:0; }
+.cms-fields-image {
+  position:relative; isolation:isolate; width:100%; display:block; overflow:hidden; border-radius:.4rem; border:1px solid #8f6d63; cursor:zoom-in;
+}
+.cms-fields-image:focus-visible { outline:2px solid #854d40; outline-offset:3px; }
+.cms-fields-image img { width:100%; height:auto; display:block; }
+.cms-fields-grid figcaption { margin-top:.45rem; color:#64615d; font-size:.71rem; }
+.cms-field-pin,.cms-field-number {
+  width:1.6rem;height:1.6rem; flex:none;
+  display:grid;place-items:center;border-radius:50%;
+  font-size:.75rem;font-weight:700;line-height:1;
+}
+.cms-field-pin {
+  position:absolute;z-index:1;background:#fff1df;color:#4f281c;
+  border:1px solid #694035;box-shadow:0 1px 5px #170b078c;
+}
+.cms-field-pin-1 { right:6%; top:5%; }
+.cms-field-pin-2 { right:4%; top:39%; }
+.cms-field-pin-3 { right:2%; bottom:6.5%; }
+.cms-fields-key { display:grid; gap:.9rem; padding:0; margin:0; }
+.cms-fields-key li { display:flex; gap:.65rem; align-items:start; }
+.cms-fields-key li + li { padding-top:.7rem; border-top:1px solid #dddad2; }
+.cms-field-number { background:#3c281f; color:#fff1df; }
+.cms-fields-key strong { display:block; color:#2a2a2a; font-size:.875rem; }
+.cms-fields-key p { margin-top:.13rem; color:#64615d; font-size:.81rem; line-height:1.42; }
+@media (min-width: 48rem) {
+  .cms-rewards-vertical .cms-cover__art { aspect-ratio:2.04; max-height:28rem; }
+  .cms-rewards-vertical .cms-cover__tile--1 { width:23%; left:38.5%; top:5%; }
+  .cms-rewards-vertical .cms-cover__tile--0,.cms-rewards-vertical .cms-cover__tile--2 { top:11%; width:21.2%; }
+  .cms-rewards-vertical .cms-cover__tile--0 { left:17.5%; transform:rotate(-6deg); }
+  .cms-rewards-vertical .cms-cover__tile--2 { right:17.5%; transform:rotate(6deg); }
+  .cms-rewards-vertical .cms-cover__brands { padding-inline:14%; }
+  .cms-rewards-caption { display:grid; grid-template-columns:1fr auto; gap:.2rem 1rem; }
+  .cms-rewards-caption strong { grid-column:1; }
+  .cms-rewards-caption p { grid-row:2; }
+  .cms-rewards-caption span { grid-column:2; grid-row:1; margin-top:0; }
+  .cms-fields-grid { grid-template-columns:minmax(0,1.65fr) minmax(0,1fr); gap:1.5rem; }
+  .cms-field-pin-1 { right:5%; top:7%; }
+  .cms-field-pin-2 { right:51%; top:39%; }
+  .cms-field-pin-3 { right:60%; bottom:6%; }
+}
+
+.cms-brand-modes h2 {
+  font-size:clamp(1.2rem,3vw,1.65rem); font-weight:500; line-height:1.25; letter-spacing:-.025em; margin-bottom:.5rem;
+}
+.cms-brand-modes > p.cms-fields-intro { max-width:40rem; }
+.cms-brand-modes + .cms-fields {
+  border-top: 1px solid #e5e5e0;
+  margin-top:2.35rem;
+  padding-top:2.25rem;
+}
+.cms-brand-modes-grid { display:grid; gap:1.3rem; align-items:end; }
+.cms-brand-matrix table { width:100%; table-layout:fixed; text-align:left; border-collapse:collapse; }
+.cms-brand-matrix caption { text-align:left; font-size:.78rem; font-weight:600; padding:0 0 .6rem; }
+.cms-brand-matrix th,.cms-brand-matrix td { border-bottom:1px solid #e5e5e0; padding:.48rem .25rem; text-align:left; vertical-align:middle; }
+.cms-brand-matrix th { color:#333; font-weight:600; font-size:.72rem; }
+.cms-brand-matrix thead th:first-child { width:21%; }
+.cms-brand-matrix th:first-child { padding-left:0; }
+.cms-brand-swatch { display:block; height:.65rem; max-width:5.2rem; width:94%; border-radius:2px; }
+.cms-brand-alias { display:block; color:#64615d; font-size:.65rem; line-height:1.22; overflow-wrap:anywhere; margin-top:.3rem; }
+.cms-brand-modes-grid figcaption { margin-top:.55rem; color:#64615d; font-size:.72rem; }
+.cms-brand-selector { width:min(100%, 11rem); }
+.cms-brand-selector img { display:block; width:100%; height:auto; border-radius:.3rem; }
+@media (min-width:48rem) {
+  .cms-brand-modes-grid { grid-template-columns:minmax(0,1fr) 11rem; gap:2.75rem; }
+  .cms-brand-matrix th,.cms-brand-matrix td { padding:.58rem .45rem; }
+  .cms-brand-matrix th { font-size:.8rem; }
+  .cms-brand-alias { font-size:.72rem; }
+  .cms-brand-modes + .cms-fields { margin-top:3rem; padding-top:2.5rem; }
+}
+
+.cms-brand-matrix td { vertical-align:top; }
+
+.cms-brand-font { color:#333; font-size:.72rem; line-height:1.35; overflow-wrap:break-word; }
+@media (min-width:48rem) { .cms-brand-font { font-size:.82rem; } }

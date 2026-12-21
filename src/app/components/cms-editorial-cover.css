@@ -1,0 +1,69 @@
+.cms-cover {
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+  border: 1px solid #312521;
+  border-radius: .42rem;
+  background-color: #16110f;
+  background-image:
+    repeating-linear-gradient(90deg, transparent 0 31px, #ffe9d80b 31px 32px),
+    repeating-linear-gradient(0deg, transparent 0 31px, #ffe9d80b 31px 32px),
+    radial-gradient(ellipse at 52% 26%, #724333 0%, #35221b 45%, #18110f 74%);
+}
+.cms-cover__art {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1.08;
+  max-height: 27rem;
+}
+.cms-cover__tile {
+  position: absolute;
+  overflow: hidden;
+  border: 1px solid #fff3e04d;
+  border-radius: .35rem;
+  box-shadow: 0 .6rem 1.5rem #08050599;
+}
+.cms-cover__tile img { width: 100%; height: auto; display: block; }
+.cms-cover__tile--0 {
+  top: 17%;
+  left: 6%;
+  width: 43%;
+  transform: rotate(-8deg);
+}
+.cms-cover__tile--1 {
+  top: 7.5%;
+  left: 26%;
+  width: 48%;
+  z-index: 2;
+  box-shadow: 0 .65rem 2rem #110701dc;
+}
+.cms-cover__tile--2 {
+  top: 17%;
+  right: 6%;
+  width: 43%;
+  transform: rotate(8deg);
+}
+.cms-cover__art::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  inset: auto 0 0;
+  height: 17%;
+  background: linear-gradient(transparent, #18110f);
+  z-index: 3;
+}
+.cms-cover__brands {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: .2rem;
+  padding: .72rem .35rem .8rem;
+  background: #18110f;
+  border-top: 1px solid #e4bc9d26;
+  text-align: center;
+  color: #f1dfd2;
+  font-size: .66rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.cms-cover__brands span:nth-child(2) { color: #fff2df; font-weight: 650; }
