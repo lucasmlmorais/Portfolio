@@ -6,8 +6,7 @@ import { ImageModal } from "../components/ImageModal";
 import { Reveal } from "../components/Reveal";
 import { ReadingProgress } from "../components/ReadingProgress";
 import { useLocale, useTranslations } from "../../i18n/context";
-import cmsHero from "../../imports/case-studies/cms-intro.png";
-import { CmsMobileHero } from "../components/CmsMobileHero";
+import { CmsRewardsCover, CmsBrandModes, CmsEditableFields } from "../components/CmsVisualReview";
 import cmsShowcase1 from "../../imports/case-studies/cms-showcase-1.png";
 import cmsShowcase2 from "../../imports/case-studies/cms-showcase-2.png";
 import cmsProblemDesktopEn from "../../imports/case-studies/cms-problem-en.png";
@@ -71,32 +70,7 @@ export function CaseStudyCMS() {
         {common.backToWork}
       </Link>
 
-      <CmsMobileHero {...t.mobileHero} />
-
-      <div className="hidden md:block">
-        <h1 className="text-4xl lg:text-5xl mb-6 tracking-tight leading-tight">
-          {t.title}
-        </h1>
-        <p className="text-xl text-[#666] mb-12 leading-relaxed">
-          {t.subtitle}
-        </p>
-
-        <div
-          className="rounded-sm mb-16 overflow-hidden cursor-pointer hover:opacity-95 transition-opacity"
-          onClick={() => setModalImage({ src: cmsHero, alt: t.title })}
-        >
-          <picture>
-            <source media="(min-width: 48rem)" srcSet={cmsHero} />
-            <img
-              src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-              alt={t.title}
-              width={1630}
-              height={965}
-              className="w-full h-auto"
-            />
-          </picture>
-        </div>
-      </div>
+      <CmsRewardsCover title={t.mobileHero.title} locale={locale} />
 
       {/* Overview */}
       <Reveal>
@@ -119,6 +93,11 @@ export function CaseStudyCMS() {
         <p className="text-[#666] leading-relaxed">{t.overview.body}</p>
       </section>
       </Reveal>
+
+      <div className="cms-updated-proof">
+        <CmsBrandModes locale={locale} />
+        <CmsEditableFields locale={locale} />
+      </div>
 
       {/* Showcase */}
       <Reveal>
