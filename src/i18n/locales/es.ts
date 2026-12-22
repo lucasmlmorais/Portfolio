@@ -84,7 +84,7 @@ export const es: Dictionary = {
       cms: {
         title: "Migración de CMS para una plataforma multimarca de restaurantes",
         description:
-          "Migré un CMS heredado para 3 marcas de restaurantes. Reduje los componentes únicos de cientos a decenas y le di a los equipos sin perfil de diseño control sobre las actualizaciones de rutina.",
+          "Migré el CMS heredado de tres marcas de restaurantes, reduciendo en un 60% los componentes únicos del sistema de diseño y dando autonomía a marketing para actualizar contenido.",
         tags: ["Sistemas de diseño", "B2B", "QSR"],
       },
       ordering: {
@@ -186,7 +186,7 @@ export const es: Dictionary = {
         intro:
           "Desde 2022, lidero la relación con el cliente y la operación de diseño de la cuenta, coordinando a especialistas en investigación UX, diseño visual y UX writing.",
         items: [
-          "Lideré el diseño de la migración del CMS de tres marcas de restaurantes, con un 60% menos de componentes únicos que mantener.",
+          "Lideré el diseño de la migración del CMS de tres marcas de restaurantes, con un 60% menos de componentes únicos en el sistema de diseño.",
           "Diseñé mejoras en el flujo de pedidos de una plataforma cuya conversión general pasó del 6% al 8%.",
           "Referente de UX en analítica de datos, plataformas de gestión interna, apps de comunidad móvil, plataformas de restaurantes/QSR, e-commerce y productos internacionales",
           "Facilito talleres de discovery y doy soporte a discovery continuo en proyectos de mayor duración",
@@ -364,7 +364,7 @@ export const es: Dictionary = {
       boxes: [
         {
           title: "Sistema de variantes de componentes",
-          body: "Una arquitectura flexible con variantes tematizables, compartida por las 3 marcas, reemplazó cientos de componentes hechos a medida por unas pocas decenas. Y volvió al sistema más flexible, no menos.",
+          body: "Una arquitectura de diseño compartida por las tres marcas consolidó componentes similares en variantes, reduciendo la biblioteca sin limitar la flexibilidad editorial.",
         },
         {
           title: "Herramientas de autoservicio",
@@ -396,13 +396,13 @@ export const es: Dictionary = {
     outcomes: {
       heading: "Resultados",
       stats: [
-        { stat: "75%", label: "Menos solicitudes de diseño para actualizaciones de contenido de rutina" },
-        { stat: "60%", label: "Menos componentes únicos que mantener en todas las marcas" },
+        { stat: "< 5/año", label: "Promedio de solicitudes para crear o modificar componentes tras la primera versión, a lo largo de 5 años de proyecto" },
+        { stat: "60%", label: "Menos componentes únicos en el sistema de diseño de las tres marcas" },
         { stat: "100%", label: "Migración completada sin tiempo de inactividad para los clientes" },
         { stat: "6 → 3 meses", label: "Tiempo para lanzar una marca en el nuevo CMS: 6 meses para Outback, la primera y más compleja, 3 meses cada una para Carrabba's y Bonefish Grill" },
       ],
       closing:
-        "El equipo de diseño dejó de atender solicitudes de actualización de rutina y empezó a invertir ese tiempo en el lanzamiento de nuevas marcas.",
+        "Marketing ganó autonomía para realizar actualizaciones de contenido de rutina sin solicitar cambios en los componentes al equipo de diseño.",
     },
     learnings: {
       heading: "Aprendizajes",

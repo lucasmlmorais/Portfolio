@@ -84,7 +84,7 @@ export const ptBR: Dictionary = {
       cms: {
         title: "Migração de CMS para uma Plataforma Multimarca de Restaurantes",
         description:
-          "Migrei o CMS legado de 3 marcas de restaurante. Reduzi os componentes únicos de centenas para poucas dezenas e dei ao time sem perfil técnico controle sobre atualizações de rotina.",
+          "Migrei o CMS legado de três marcas de restaurantes, reduzindo em 60% os componentes únicos no Design System e dando autonomia ao marketing para atualizar conteúdo.",
         tags: ["Design de Sistemas", "B2B", "QSR"],
       },
       ordering: {
@@ -186,7 +186,7 @@ export const ptBR: Dictionary = {
         intro:
           "Desde 2022, lidero o relacionamento com o cliente e a operação de design da conta, coordenando especialistas de UX Research, Visual Design e UX Writing.",
         items: [
-          "Liderei o design da migração de CMS de três marcas de restaurantes, com 60% menos componentes únicos para manter.",
+          "Liderei o design da migração de CMS de três marcas de restaurantes, com 60% menos componentes únicos no Design System.",
           "Desenhei melhorias na jornada de pedidos de uma plataforma cuja conversão geral passou de 6% para 8%.",
           "Referência de UX design entre produtos de analytics de dados, plataformas de gestão interna, apps de comunidade mobile, plataformas de restaurante/QSR, e-commerce e produtos internacionais",
           "Facilito workshops de discovery e apoio discovery contínuo em projetos mais longos",
@@ -364,7 +364,7 @@ export const ptBR: Dictionary = {
       boxes: [
         {
           title: "Sistema de variantes de componentes",
-          body: "Uma arquitetura flexível com variantes temáticas, compartilhada pelas 3 marcas, substituiu centenas de componentes únicos por poucas dezenas. E deixou o sistema mais flexível, não menos.",
+          body: "Uma arquitetura compartilhada pelas três marcas consolidou componentes semelhantes em variantes, reduzindo a biblioteca sem limitar a flexibilidade de edição.",
         },
         {
           title: "Ferramentas de autoatendimento",
@@ -396,13 +396,13 @@ export const ptBR: Dictionary = {
     outcomes: {
       heading: "Resultados",
       stats: [
-        { stat: "75%", label: "Menos pedidos de design para atualizações de conteúdo de rotina" },
-        { stat: "60%", label: "Menos componentes únicos para manter em todas as marcas" },
+        { stat: "< 5/ano", label: "Média de pedidos para criar ou alterar componentes após a primeira versão, ao longo de 5 anos de projeto" },
+        { stat: "60%", label: "Menos componentes únicos no Design System das três marcas" },
         { stat: "100%", label: "Migração concluída sem downtime para o cliente final" },
         { stat: "6 → 3 meses", label: "Tempo para lançar uma marca no novo CMS: 6 meses para o Outback, a primeira e mais trabalhosa, 3 meses cada para Carrabba's e Bonefish Grill" },
       ],
       closing:
-        "O time de design parou de receber pedidos de atualização de rotina e passou a investir esse tempo em lançamentos de novas marcas.",
+        "O marketing ganhou autonomia para atualizar o conteúdo de rotina sem precisar recorrer ao design para alterar componentes.",
     },
     learnings: {
       heading: "Aprendizados",
