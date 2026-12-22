@@ -84,7 +84,7 @@ export const en: Dictionary = {
       cms: {
         title: "CMS Migration for a Multi-Brand Restaurant Platform",
         description:
-          "Migrated a legacy CMS for 3 restaurant brands. Cut unique components from hundreds to dozens and gave non-design teams control over routine updates.",
+          "Migrated the legacy CMS for three restaurant brands, reducing unique design system components by 60% and giving marketing teams control over routine content updates.",
         tags: ["Systems Design", "B2B", "QSR"],
       },
       ordering: {
@@ -186,7 +186,7 @@ export const en: Dictionary = {
         intro:
           "Since 2022, I’ve led the client relationship and design operations for the account, coordinating UX research, visual design, and UX writing specialists.",
         items: [
-          "Led design for a CMS migration across three restaurant brands, leaving 60% fewer unique components to maintain.",
+          "Led design for a CMS migration across three restaurant brands, with 60% fewer unique components in the design system.",
           "Designed improvements to the ordering journey on a platform where overall conversion rose from 6% to 8%.",
           "UX design reference across data analytics, internal management platforms, mobile community apps, restaurant/QSR platforms, e-commerce, and international products",
           "Facilitate discovery workshops and support continuous discovery on longer engagements",
@@ -364,7 +364,7 @@ export const en: Dictionary = {
       boxes: [
         {
           title: "Component variant system",
-          body: "A flexible architecture with themeable variants, shared across the 3 brands, replaced hundreds of one-off components with a few dozen. And made the system more flexible, not less.",
+          body: "A design system architecture shared across the three brands consolidated similar components into variants, reducing the library without limiting editorial flexibility.",
         },
         {
           title: "Self-service tooling",
@@ -396,13 +396,13 @@ export const en: Dictionary = {
     outcomes: {
       heading: "Outcomes",
       stats: [
-        { stat: "75%", label: "Fewer design requests for routine content updates" },
-        { stat: "60%", label: "Fewer unique components to maintain across all brands" },
+        { stat: "< 5/year", label: "Average requests to create or modify components after the first release, over 5 years of the project" },
+        { stat: "60%", label: "Fewer unique components in the design system across all three brands" },
         { stat: "100%", label: "Migration completed with zero customer-facing downtime" },
         { stat: "6 → 3 months", label: "Time to launch a brand on the new CMS: 6 months for Outback, the first and most involved, 3 months each for Carrabba's and Bonefish Grill" },
       ],
       closing:
-        "The design team stopped fielding routine update requests and started spending that time on new brand launches instead.",
+        "Marketing teams gained the autonomy to make routine content updates without asking Design to modify components.",
     },
     learnings: {
       heading: "Learnings",
